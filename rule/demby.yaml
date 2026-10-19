@@ -6,8 +6,6 @@ payload:
   - DOMAIN-KEYWORD,asuba
 #lyrebird
   - DOMAIN-KEYWORD,birdemby
-#nanflix
-  - DOMAIN-KEYWORD,p.nanfl
 #peach
   - DOMAIN-KEYWORD,embymv.t
 #qdz
@@ -18,6 +16,5 @@ payload:
   - DOMAIN-KEYWORD,uhd
 #v
   - DOMAIN-KEYWORD,viclu
-  - DOMAIN-KEYWORD,06699.x
 #yb
   - DOMAIN-KEYWORD,emby.m

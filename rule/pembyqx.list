@@ -5,25 +5,17 @@ host-keyword, six.sit, PROXY
 #ask
 host-keyword, 711.lo, PROXY
 host-keyword, sk.as, PROXY
-#jms
-host-keyword, cr18, PROXY
-#kiku
-host-keyword, ucloudho, PROXY
 #myg
 host-keyword, aiemb, PROXY
 #nanflix
-host-keyword, a.nanfl, PROXY
+host-keyword, a.nanflix, PROXY
 #peach
-host-keyword, te.embymv.l, PROXY
+host-keyword, te.embymv, PROXY
 #sd
 host-keyword, saturday, PROXY
 #th
 host-keyword, tanhua, PROXY
 #youno
 host-keyword, youno, PROXY
-#yd
-host-keyword, kessok, PROXY
 #yqb
 host-keyword, emby.heis, PROXY
-#zpr
-host-keyword, embypl, PROXY
