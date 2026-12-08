@@ -15,6 +15,9 @@ host-keyword, te.embymv, PROXY
 host-keyword, saturday, PROXY
 #th
 host-keyword, tanhua, PROXY
+#yb
+host-keyword, emby.m, PROXY
+host-keyword, proxyz, PROXY
 #youno
 host-keyword, youno, PROXY
 #yqb
