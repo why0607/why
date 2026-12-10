@@ -1,4 +1,3 @@
-#pemby
 #alphatv
 DOMAIN-KEYWORD,alphatv
 DOMAIN-KEYWORD,six.sit
@@ -10,9 +9,11 @@ DOMAIN-KEYWORD,aiemb
 #nanflix
 DOMAIN-KEYWORD,a.nanflix
 #peach
-DOMAIN-KEYWORD,te.embymv
+DOMAIN-KEYWORD,embymv.c
 #sd
 DOMAIN-KEYWORD,saturday
+#sf
+DOMAIN-KEYWORD,y.shufu.c
 #th
 DOMAIN-KEYWORD,tanhua
 #yb
@@ -22,3 +23,5 @@ DOMAIN-KEYWORD,proxyz
 DOMAIN-KEYWORD,youno
 #yqb
 DOMAIN-KEYWORD,emby.heis
+#zdz
+DOMAIN-KEYWORD,emby.wt.heis

@@ -1,4 +1,3 @@
-#pemby
 #alphatv
 host-keyword, alphatv, PROXY
 host-keyword, six.sit, PROXY
@@ -10,9 +9,11 @@ host-keyword, aiemb, PROXY
 #nanflix
 host-keyword, a.nanflix, PROXY
 #peach
-host-keyword, te.embymv, PROXY
+host-keyword, embymv.c, PROXY
 #sd
 host-keyword, saturday, PROXY
+#sf
+host-keyword, y.shufu.c, PROXY
 #th
 host-keyword, tanhua, PROXY
 #yb
@@ -22,3 +23,5 @@ host-keyword, proxyz, PROXY
 host-keyword, youno, PROXY
 #yqb
 host-keyword, emby.heis, PROXY
+#zdz
+host-keyword, emby.wt, PROXY
